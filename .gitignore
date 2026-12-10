@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Allure Reports (генерируются заново при каждом запуске)
+allure-results/
+allure-report/
+
+# macOS system files (чтобы не засорять репозиторий)
+.DS_Store
+
+# PyCharm project settings (раскомментируйте, если хотите скрыть настройки IDE)
+.idea/
