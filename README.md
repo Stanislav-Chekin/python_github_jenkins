@@ -36,4 +36,4 @@
    ```bash
    git clone https://github.com/Stanislav-Chekin/python_github_jenkins.git
    cd python_github_jenkins
-   
+Отчет Allure в Jenkins: https://jenkins.qa.guru/view/qa-guru-students/job/python_cicd_ss_github_tests/3/allure/ 
